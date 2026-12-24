@@ -1,0 +1,6 @@
+/target
+/manual-src
+/images.yaml
+/sources.yaml
+/*.pdf
+/out.json
